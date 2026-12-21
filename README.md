@@ -16,4 +16,9 @@ https://agent.jotform.com/01a29781b99870008192a1d02bf580bc35e2
 BrightNest Technologies is a fictional company used for demonstration. All data is made up.
 
 ## Repository contents
-See folders above.
+1. README.md
+2. knowledge_base.md
+3. qa_pairs.md
+4. agent_instructions.md
+5. 03 PDFs
+6. screenshots of knowledge base, files, Ai Agent interface.
