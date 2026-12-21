@@ -21,4 +21,8 @@ BrightNest Technologies is a fictional company used for demonstration. All data 
 3. qa_pairs.md
 4. agent_instructions.md
 5. 03 PDFs
-6. screenshots of knowledge base, files, Ai Agent interface.
+6. ## Screenshots
+![Knowledge base](01_knowledge_base.png)
+![Files](02_files.png)
+![Agent interface](03_Agent_Interface.png)
+![Interface 2](04_interface2.png)
